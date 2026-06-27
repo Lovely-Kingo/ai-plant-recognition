@@ -1,50 +1,50 @@
 {
-  "name": "AI植物识别",
-  "appid": "",
-  "description": "基于百度AI视觉的植物识别小程序 — uniapp + uniCloud",
-  "versionName": "1.0.0",
-  "versionCode": "100",
-  "vueVersion": "2",
-  "mp-weixin": {
-    "appid": "",
-    "setting": {
-      "urlCheck": false,
-      "es6": true,
-      "postcss": true,
-      "minified": true
+    "name" : "AI植物识别",
+    "appid" : "__UNI__9AE5412",
+    "description" : "基于百度AI视觉的植物识别小程序 — uniapp + uniCloud",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "vueVersion" : "2",
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false,
+            "es6" : true,
+            "postcss" : true,
+            "minified" : true
+        },
+        "usingComponents" : true
     },
-    "usingComponents": true
-  },
-  "app-plus": {
-    "usingComponents": true,
-    "nvueStyleCompiler": "uni-app",
-    "compilerVersion": 3,
-    "splashscreen": {
-      "alwaysShowBeforeRender": true,
-      "waiting": true,
-      "autoclose": true,
-      "delay": 0
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        "modules" : {},
+        "distribute" : {
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>"
+                ]
+            },
+            "ios" : {},
+            "sdkConfigs" : {}
+        }
     },
-    "modules": {},
-    "distribute": {
-      "android": {
-        "permissions": [
-          "<uses-permission android:name=\"android.permission.CAMERA\"/>",
-          "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
-          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>"
-        ]
-      },
-      "ios": {},
-      "sdkConfigs": {}
+    "h5" : {
+        "title" : "AI植物识别",
+        "router" : {
+            "mode" : "hash"
+        }
+    },
+    "uniCloud" : {
+        "provider" : "aliyun"
     }
-  },
-  "h5": {
-    "title": "AI植物识别",
-    "router": {
-      "mode": "hash"
-    }
-  },
-  "uniCloud": {
-    "provider": "aliyun"
-  }
 }

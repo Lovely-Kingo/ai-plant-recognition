@@ -9,8 +9,8 @@
  */
 
 // ====== 百度AI配置（请替换为你自己的）======
-const BAIDU_API_KEY = 'YOUR_API_KEY'
-const BAIDU_SECRET_KEY = 'YOUR_SECRET_KEY'
+const BAIDU_API_KEY = 'lwcXRImpoK3aLLwUgsVmLO08'
+const BAIDU_SECRET_KEY = 'YYZNPCKMVxPloj2xqEtVxBeqqVFlIFtc'
 // ==========================================
 
 // access_token 缓存
